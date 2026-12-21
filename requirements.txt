@@ -3,7 +3,7 @@ Django==6.1.4
 deep-translator==1.11.4
 dj-database-url==3.1.2
 gunicorn==27.0.1
-inflect==7.5.0
+inflect==7.6.0
 pypdf==7.4.1
 python-docx==1.2.0
 whitenoise==6.12.0
